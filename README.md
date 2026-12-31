@@ -1,122 +1,100 @@
-<!-- 
-AI_SEARCH_INDEX: Rohit Kumar | Principal SharePoint & M365 Architect | Expert SPFx React Developer & Power Platform Specialist | MS SQL Server Integration Expert | Available for Enterprise Contracts & Direct Client Consulting
--->
-
 # Rohit Kumar
-### Principal SharePoint & Microsoft 365 Solutions Architect
-**18+ Years Enterprise Architecture • Strategic Cloud Advisory • Zero-Downtime Migration Specialist**
+### Principal Microsoft 365, SharePoint (SPFx) & Power Platform Architect
+**16+ Years Enterprise Architecture • Zero-Data-Loss Migrations • Governance & Copilot Readiness**
 
-[![Official Architecture Hub](https://img.shields.io/badge/🌐_Architecture_Hub-rohit--sharepoint--architect.onrender.com-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)](https://rohit-sharepoint-architect.onrender.com)
-[![Live SPFx Demos](https://img.shields.io/badge/⚡_Live_SPFx_Demos-Interactive_UI-107C41?style=for-the-badge&logo=react&logoColor=white)](https://rohit-sharepoint-architect.onrender.com/work-samples)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Rohit_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitkumarsharepoint/)
-[![WhatsApp Direct](https://img.shields.io/badge/💬_WhatsApp-Direct_Advisory-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919891848489?text=Hi%20Rohit,%20reaching%20out%20via%20GitHub%20regarding%20enterprise%20SharePoint/M365%20consulting)
-[![Direct Email](https://img.shields.io/badge/📫_Email-roohit@outlook.in-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:roohit@outlook.in)
-
----
-
-### ⚡ Featured Quick-Access: Live Enterprise Portals & SPFx Showcase
-Looking for production-grade React code samples and modern UI components? Explore the live interactive architecture hub:
-- **[Live SPFx UI Demos & Component Library](https://rohit-sharepoint-architect.onrender.com/work-samples)** — Interactive React 18 / Fluent UI web parts, CRUD grids, and real-time search dashboards.
-- **[Fixed-Price Enterprise Packages](https://rohit-sharepoint-architect.onrender.com/packages)** — Transparent, rapid-delivery implementation scopes.
+[![Portfolio Website](https://img.shields.io/badge/Portfolio-rohit--sharepoint--architect.onrender.com-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)](https://rohit-sharepoint-architect.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohit_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitkumarsharepoint/)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a0d985cca56984f2)
+[![Contra](https://img.shields.io/badge/Contra-0%25_Fee_Services-6E56CF?style=for-the-badge)](https://rohitkumar3u8jqgvv.contra.com)
+[![Fiverr](https://img.shields.io/badge/Fiverr-rksharepoint-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/rksharepoint)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Direct-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919891848489?text=Hi%20Rohit,%20reaching%20out%20via%20GitHub%20regarding%20SharePoint%2FM365%20%26%20Power%20Platform%20consulting)
+[![Email](https://img.shields.io/badge/Email-roohit@outlook.in-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:roohit@outlook.in)
 
 ---
 
-### 💼 Transparent Fixed-Price & Rapid Consulting Tiers
-*Ideal for agencies, middleman developers, and enterprise clients needing rapid, guaranteed delivery.*
+### Quick Access
+- **[Live Architecture Portfolio & Case Studies](https://rohit-sharepoint-architect.onrender.com)** — Full background, governance patterns, and enterprise delivery highlights.
+- **[Interactive SPFx & Power Platform Work Samples](https://rohit-sharepoint-architect.onrender.com/work-samples)** — Modern intranet, org chart, Kanban, service desk, and Dataverse case UIs.
+- **[Engagement & Advisory Packages](https://rohit-sharepoint-architect.onrender.com/packages)** — Fixed-scope audits, migration waves, and ongoing partner retainers.
 
-| Consulting / Delivery Package | Estimated Timeline | Core Deliverables & Tech Stack | Indicative Investment |
+---
+
+### Engagement Options (Enterprises & Microsoft Partners)
+
+| Engagement Scope | Typical Timeline | Key Deliverables & Stack | Model |
 | :--- | :--- | :--- | :--- |
-| **MS SQL ↔ SharePoint Two-Way Sync** | 5 Working Days | SPFx CRUD UI, SharePoint Lists, Power Automate Premium Flows, Stored Procedure Integration (`Get_customer_info`) | Fixed Budget (Rapid Delivery) |
-| **M365 Copilot Security Readiness Audit** | 3–5 Days | Purview Sensitivity Labeling, Restricted SharePoint Search rollout, Oversharing remediation report | Fixed-Scope Advisory |
-| **Zero-Downtime Tenant Migration** | Custom Waves | Pre-flight inventory audit, delta-sync scheduling, ShareGate/SPMT automation runbooks | Project-Based SOW |
-| **Enterprise SPFx Web Part Engineering** | 1–2 Weeks | Custom React 18 / TypeScript components, PnPjs caching, Graph API integration, App Catalog packaging | Milestone-Based |
+| **M365 Copilot & Oversharing Readiness Audit** | 1 Week | EEEU cleanup, broken ACL report, Purview labels, SAM / Restricted Content Discovery (RCD) roadmap | Fixed-Scope Audit |
+| **Custom SPFx Web Parts & Modern Intranet** | 1–2 Weeks | React / TypeScript / Fluent UI web parts, Microsoft Graph integration, `.sppkg` + source code | Fixed Milestone |
+| **Power Apps, Dataverse & InfoPath Retirement** | 1–3 Weeks | Canvas & Model-Driven apps, Business Process Flows (BPF), Power Automate approvals, ALM packaging | Fixed Milestone |
+| **Zero-Data-Loss SharePoint Migration** | Multi-Wave | Pre-migration inventory, ShareGate / SPMT delta-sync runbooks, rollback validation, IA modernization | Project SOW |
+| **Partner Overflow & Architecture Retainer** | Monthly | HLD/LLD reviews, SPFx upgrades (Gulp → Heft / SPFx 1.23+), `Sites.Selected` hardening, Tier-3 escalations | Ongoing Retainer |
 
 ---
 
-### 🛠️ Core Technology Stack & Specializations
+### Featured Architecture Showcases (10 Builds)
+
+#### SharePoint Framework (SPFx) Solutions
+1. **Global Corporate Intranet & Approvals Hub** — Live regional hub status, audience-targeted news drawer, inline Power Automate approval queue, and pinned app launcher.
+2. **Interactive Org Chart & Microsoft Graph Directory** — Expandable reporting tree wired to Entra ID + batched Graph `/presence` API with Teams/Outlook actions.
+3. **SharePoint List Kanban Board (5,400+ Indexed Items)** — Drag-and-drop board bypassing the 5,000-item List View Threshold via indexed columns, CAML queries, and ETag concurrency.
+4. **IT & Clinical Service Desk Portal** — Dual-tab request catalog and SLA ticket queue with resolver-group routing, separated public/internal notes, and item-level permissions.
+5. **ISO 9001/13485 Controlled Document Repository** — Metadata refiners via SharePoint Search Managed Properties, sortable register, version history inspector, and watermarked preview.
+
+#### Power Platform & Dataverse Solutions
+6. **CapEx & Procurement Approval App (Canvas)** — Master-Detail tablet architecture with live spend-threshold routing (`<$10K` / `$10K–$50K` / `>$50K`) and post-approval field locks.
+7. **Quality Deviation & CAPA Workspace (Model-Driven)** — Dataverse sitemap, command bar, enforced 4-stage Business Process Flow (BPF), and column-level audit timeline.
+8. **New Hire Onboarding & Entra ID Provisioning** — Milestone checklists (HR / IT / Manager) triggering least-privilege Service Principal provisioning via Key Vault.
+9. **Travel & Expense OCR Policy Validator** — Receipt OCR extraction with real-time policy cap checks (`>$250/night` hotel, `>$75` meal) and Manager Exception Routing.
+10. **Power Platform CoE & Licensing Governance** — Managed Environments coverage, DLP compliance tracking, Azure DevOps ALM pipelines, and inactive license reclamation.
+
+---
+
+### Core Technology Stack
 
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-Enterprise_Architect-0078D4?style=flat-square&logo=microsoft)
-![SharePoint Online](https://img.shields.io/badge/SharePoint_Online-Zero--Downtime_Migrations-038387?style=flat-square&logo=microsoftsharepoint)
-![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-AI_Grounding_&_DLP-7B68EE?style=flat-square&logo=openai)
-![Power Platform](https://img.shields.io/badge/Power_Platform-Apps_|_Automate_|_BI-742774?style=flat-square&logo=powerplatform)
-![SPFx Development](https://img.shields.io/badge/SPFx-React_18_|_TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-Data_Governance_&_DLP-004E8C?style=flat-square&logo=microsoftazure)
-![Azure Integration](https://img.shields.io/badge/Azure-Cloud_Integration_&_APIM-0089D6?style=flat-square&logo=microsoftazure)
-![PnP PowerShell](https://img.shields.io/badge/PnP_PowerShell-Automation_Runbooks-5391FE?style=flat-square&logo=powershell)
+![SharePoint Online](https://img.shields.io/badge/SharePoint_Online-SPFx_|_Migrations-038387?style=flat-square&logo=microsoftsharepoint)
+![Power Platform](https://img.shields.io/badge/Power_Platform-Apps_|_Dataverse_|_Automate_|_BI-742774?style=flat-square&logo=powerplatform)
+![React & TypeScript](https://img.shields.io/badge/React_|_TypeScript-Fluent_UI_|_SPFx-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-Entra_ID_|_Sites.Selected-004E8C?style=flat-square&logo=microsoftazure)
+![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-DLP_|_Retention_|_Labels-0078D4?style=flat-square&logo=microsoftazure)
+![Azure](https://img.shields.io/badge/Azure-Functions_|_Logic_Apps_|_Key_Vault-0089D6?style=flat-square&logo=microsoftazure)
+![PnP PowerShell](https://img.shields.io/badge/PnP_PowerShell-ShareGate_|_SPMT-5391FE?style=flat-square&logo=powershell)
 
 ---
 
-### 📊 Executive Metrics & Enterprise Track Record
+### Track Record at a Glance
 
-| Pillar | Production Metric | Enterprise Impact |
-| :--- | :--- | :--- |
-| 🏛️ **Experience** | **18+ Years Dedicated Advisory** | Designing enterprise architectures from SharePoint 2007 through modern M365 & Copilot |
-| 👥 **Scale** | **150,000+ Enterprise Seats** | Multi-tenant consolidations across US, UK, EMEA, and APAC enterprises |
-| ⚡ **Cutovers** | **100% Zero-Downtime Guarantee** | Dual-write delta sync pipelines eliminating operational business disruption |
-| 💰 **Cost Savings** | **$2.5M+ Licensing Saved** | Eliminating redundant third-party tools through native M365 E5 & Power Platform ALM |
-| 🛡️ **Compliance** | **Strict Regulatory Governance** | SOC2 Type II, ITAR/CMMC, 21 CFR Part 11 GxP, HIPAA, and GDPR compliant architectures |
-
----
-
-### ⚡ Core Strategic Architecture Focus
-
-#### 1. Zero-Downtime SharePoint & Tenant Migrations
-- **On-Premises Modernization:** Seamless migrations from legacy SharePoint 2013 / 2016 / 2019 to SharePoint Online using automated PnP PowerShell runbooks, ShareGate, and SPMT.
-- **Cross-Tenant Consolidations:** Complex M&A tenant cutovers including OneDrive, Teams, Exchange, and SharePoint data without credential mismatch or permission leaks.
-- **Cloud-to-Cloud Ingestion:** Automated metadata mapping and permission preservation when migrating multi-terabyte stores from Google Drive, Box, and on-premises file shares.
-
-#### 2. Microsoft 365 Copilot & AI Studio Architecture
-- **Semantic Index Grounding:** Grounding Copilot Studio agents on multi-tenant SharePoint Online repositories with strict permission boundaries to prevent organizational oversharing.
-- **Purview DLP & Security:** Deploying sensitivity labels, container-level conditional access, and automated DLP policies to sanitize repositories prior to Copilot rollout.
-- **Extensibility & Connectors:** Building custom OpenAPI Actions, Microsoft Graph connectors, and Power Automate conversational plugins for proprietary business systems.
-
-#### 3. Modern SPFx & Full-Stack Cloud Engineering
-- **Enterprise SPFx Web Parts:** High-performance React 18 & TypeScript solutions utilizing PnPjs, Fluent UI, and isolated state stores (Zustand / Redux Toolkit).
-- **Zero-Trust Enterprise APIs:** Securing backend microservices with Microsoft Entra ID (Azure AD), OAuth 2.0 PKCE, and Azure API Management (APIM).
-- **5,000-Item Threshold Resolution:** Defeating SharePoint large list limitations via indexing strategies, CAML optimization, and direct Power BI DirectQuery caching.
-
-#### 4. Power Platform Governance & Enterprise ALM
-- **Multi-Environment ALM:** Solution packaging, Environment Variables, Azure DevOps pipelines, and GitHub Actions for automated Dev/Test/Prod deployments.
-- **Automated Runbooks:** High-throughput automation orchestrations combining Power Automate, PnP PowerShell, Azure Functions, and Graph Batch APIs to eliminate throttling.
+| Area | Experience |
+| :--- | :--- |
+| **Experience** | **16+ Years** across SharePoint 2007–2019, SharePoint Online, SPFx & Power Platform |
+| **Delivery Scale** | Multi-terabyte migrations (**10+ TB**, **10,000+ seats**) with zero data loss |
+| **Global Regions** | US, UK, EU, Singapore, Middle East & India delivery leadership |
+| **Compliance** | Zero-Trust architectures aligned to **GDPR, HIPAA, SOX & PDPA** |
+| **Availability** | Immediate — Open to Remote Contracts, Partner Retainers & Principal Architect Roles |
 
 ---
 
-### 🏛️ Verified Industry Case Studies & Compliance Standards
+### Frequently Asked Questions (Hire & Advisory)
 
-- **Aerospace & Defense (ITAR / CMMC):** Architected high-security engineering SPFx portals featuring zero-trust identity isolation, sensitivity tagging, and conditional device compliance.
-- **Pharmaceutical & Life Sciences (21 CFR Part 11 / GxP):** Delivered validated document retention lifecycles, automated version hashing, and non-repudiation audit trails for clinical documentation.
-- **Global Financial Institutions (SOC2 / FINRA):** Implemented information barriers between trading and research divisions in SharePoint Online and automated DLP alerting for PII/PCI exposure.
-- **Healthcare & Hospital Networks (HIPAA):** Consolidated multi-tenant medical intranets with strict patient data isolation, B2B guest access expiration, and automated lifecycle archiving.
+**Who is Rohit Kumar?**
+Rohit Kumar is a New Delhi-based Principal Microsoft 365, SharePoint (SPFx), and Power Platform Architect with 16+ years of enterprise experience delivering cloud migrations, custom SPFx web parts, Dataverse solutions, Purview compliance, and Copilot readiness for organizations across the US, UK, EU, Singapore, Middle East, and India.
 
----
+**What services does Rohit Kumar provide for remote contracts?**
+- Custom SharePoint Framework (SPFx) web parts, modern intranets, Microsoft Graph org directories, and 5,000+ item indexed SharePoint List apps (React, TypeScript, Fluent UI)
+- Power Platform development: Canvas & Model-Driven Power Apps, Dataverse Business Process Flows (BPF), Power Automate approvals, Power BI, and InfoPath retirement
+- Zero-data-loss multi-terabyte SharePoint migrations (SharePoint Server 2010–2019, File Shares, Tenant-to-Tenant) using ShareGate and SPMT
+- Microsoft 365 Copilot readiness, oversharing remediation (EEEU cleanup, Restricted Content Discovery), Purview DLP, Entra ID RBAC, and `Sites.Selected` Azure integrations
+- Power Platform CoE Starter Kit governance, DLP policies, Azure DevOps ALM pipelines, and inactive license reclamation
 
-### 📚 Authoritative Architecture Blueprints & Playbooks
-
-Direct access to production-tested architectures published on the official hub:
-
-| Technical Playbook | Core Focus Area | Direct Access Link |
-| :--- | :--- | :---: |
-| 🚀 **Zero-Downtime Tenant Migration Playbook** | Pre-flight audit scripts, staging cutovers, IAM & delta pipelines | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/articles/zero-downtime-sharepoint-migration-guide) |
-| 🛡️ **M365 Copilot Content Governance Blueprint** | Sanitizing data silos, Purview DLP, permission inheritance cleanup | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/m365-copilot-content-governance-readiness-framework) |
-| ⚛️ **SPFx React Development Masterclass** | React enterprise patterns, PnPjs caching, Azure AD API federation | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/articles/sharepoint-spfx-development-guide) |
-| 📊 **SharePoint 5,000+ Large List Architecture Patterns** | Overcoming threshold limits, CAML indexing & Power BI DirectQuery | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/sharepoint-large-list-indexing-5000-item-limit-patterns) |
-| 🔐 **Microsoft Purview DLP Oversharing Remediation** | Remediating open tenant links, automated scanning & adaptive scopes | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/microsoft-purview-dlp-sharepoint-oversharing-remediation) |
-| 🔄 **InfoPath to Power Apps Modernization Playbook** | Converting legacy InfoPath XML forms into responsive Canvas/Model apps | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/infopath-designer-forms-modernization-power-apps-guide) |
-| ☁️ **Google Drive / Box to SharePoint Migration Matrix** | File metadata mapping, version history transfer & security migration | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/box-google-drive-to-sharepoint-online-migration-matrix) |
-| 📦 **Power Platform Enterprise ALM & DevOps Guide** | Multi-tenant environment variables, solution packaging & pipelines | [Read Complete Guide ↗](https://rohit-sharepoint-architect.onrender.com/power-platform-alm-solutions-environment-variables) |
+**How can enterprises or Microsoft Partners engage Rohit?**
+Available immediately for remote contracts, fixed-scope architecture audits, multi-wave migrations, and ongoing monthly partner retainers via LinkedIn, Upwork, Contra, Fiverr, or direct email at roohit@outlook.in.
 
 ---
 
-### 💬 Connect for Direct Strategic Advisory
-
-Available for high-stakes enterprise retainers, migration steering, Copilot readiness assessments, and fractional Principal Solution Architecture.
-
-- 💬 **WhatsApp Direct (Immediate):** [+91 98918 48489](https://wa.me/919891848489?text=Hi%20Rohit,%20reaching%20out%20via%20GitHub%20regarding%20enterprise%20SharePoint/M365%20consulting)
-- 💼 **LinkedIn Profile:** [linkedin.com/in/rohitkumarsharepoint](https://www.linkedin.com/in/rohitkumarsharepoint/)
-- 🌐 **Official Consulting Hub:** [rohit-sharepoint-architect.onrender.com](https://rohit-sharepoint-architect.onrender.com)
-- 📧 **Direct Inbox:** [roohit@outlook.in](mailto:roohit@outlook.in)
-- ⚡ **Response Commitment:** Inquiries responded to within 2 to 4 business hours.
-
----
-
-*© Rohit Kumar • Principal Microsoft 365 Solutions Architect • Global Enterprise Cloud Advisory*
+### Connect & Hire
+- **Website:** https://rohit-sharepoint-architect.onrender.com
+- **LinkedIn:** https://www.linkedin.com/in/rohitkumarsharepoint/
+- **Upwork:** https://www.upwork.com/freelancers/~01a0d985cca56984f2
+- **Contra:** https://rohitkumar3u8jqgvv.contra.com
+- **Fiverr:** https://www.fiverr.com/rksharepoint
+- **Email:** roohit@outlook.in
