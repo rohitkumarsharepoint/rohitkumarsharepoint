@@ -95,6 +95,6 @@ Available immediately for remote contracts, fixed-scope architecture audits, mul
 - **Website:** https://rohit-sharepoint-architect.onrender.com
 - **LinkedIn:** https://www.linkedin.com/in/rohitkumarsharepoint/
 - **Upwork:** https://www.upwork.com/freelancers/~01a0d985cca56984f2
-- **Contra:** https://rohitkumar3u8jqgvv.contra.com
+- **Contra:** https://contra.com/rohit_kumar_3u8jqgvv
 - **Fiverr:** https://www.fiverr.com/rksharepoint
 - **Email:** roohit@outlook.in
